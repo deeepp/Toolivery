@@ -7,6 +7,8 @@ from fastapi.middleware.cors import CORSMiddleware
 import fitz  # PyMuPDF for PDF processing
 import os
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 app.add_middleware(
